@@ -1,6 +1,7 @@
-# Changes December 2, 2026
+# Changes December 3, 2026
 
 21 homes fit the rule: 8 bus to both, 7 bus to Mountain Ridge only, 6 drive to both.
 
-ADDED  6406 W Tether Trl, Phoenix  $499,000  4 bd  (bus to Mountain Ridge, drive to Terramar, 1.2 mi to Terramar)
-GONE   6635 W EL Cortez Pl, Phoenix  $469,000  (sold, pending or withdrawn)
+PRICE  4132 W Whispering Wind Dr  $464,900 -> $449,900
+PRICE  9239 W Salter Dr  $449,000 -> $439,000
+PRICE  9434 W Ross Ave  $499,900 -> $485,000
