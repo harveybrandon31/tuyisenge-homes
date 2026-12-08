@@ -1,5 +1,5 @@
-# Changes December 7, 2026
+# Changes December 8, 2026
 
-20 homes fit the rule: 8 bus to both, 6 bus to Mountain Ridge only, 6 drive to both.
+19 homes fit the rule: 7 bus to both, 6 bus to Mountain Ridge only, 6 drive to both.
 
-No changes since last run.
+GONE   6757 W Tether Trl, Peoria  $459,777  (sold, pending or withdrawn)
