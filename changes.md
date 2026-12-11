@@ -1,5 +1,5 @@
-# Changes December 10, 2026
+# Changes December 11, 2026
 
-19 homes fit the rule: 7 bus to both, 6 bus to Mountain Ridge only, 6 drive to both.
+20 homes fit the rule: 8 bus to both, 6 bus to Mountain Ridge only, 6 drive to both.
 
-PRICE  6748 W Crabapple Dr  $436,900 -> $419,900
+ADDED  6757 W Tether Trl, Peoria  $459,777  5 bd  (bus to both, 1.0 mi to Terramar)
