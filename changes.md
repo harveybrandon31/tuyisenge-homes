@@ -1,4 +1,4 @@
-# Changes December 21, 2026
+# Changes December 22, 2026
 
 18 homes fit the rule: 8 bus to both, 5 bus to Mountain Ridge only, 5 drive to both.
 
