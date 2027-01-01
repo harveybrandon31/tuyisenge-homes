@@ -1,5 +1,5 @@
-# Changes December 31, 2026
+# Changes January 1, 2027
 
-19 homes fit the rule: 8 bus to both, 6 bus to Mountain Ridge only, 5 drive to both.
+18 homes fit the rule: 7 bus to both, 6 bus to Mountain Ridge only, 5 drive to both.
 
-PRICE  4132 W Whispering Wind Dr  $449,900 -> $425,000
+GONE   27317 N 63rd Dr, Phoenix  $499,990  (sold, pending or withdrawn)
